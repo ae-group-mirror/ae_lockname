@@ -1,16 +1,16 @@
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project ae.ae v0.3.110 -->
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.33 -->
-# lockname 0.4.12
+# lockname 0.4.13
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/ae-group/ae_lockname/develop?logo=python)](
     https://gitlab.com/ae-group/ae_lockname)
 [![LatestPyPIrelease](
-    https://img.shields.io/gitlab/pipeline/ae-group/ae_lockname/release0.4.12?logo=python)](
-    https://gitlab.com/ae-group/ae_lockname/-/tree/release0.4.12)
+    https://img.shields.io/gitlab/pipeline/ae-group/ae_lockname/release0.4.13?logo=python)](
+    https://gitlab.com/ae-group/ae_lockname/-/tree/release0.4.13)
 [![PyPIVersions](https://img.shields.io/pypi/v/ae_lockname)](
     https://pypi.org/project/ae-lockname/#history)
 
->ae namespace /home/andi/src/ae_lockname portion lockname: .
+>ae namespace module portion lockname: named threading locks API.
 
 [![Coverage](https://ae-group.gitlab.io/ae_lockname/coverage.svg)](
     https://ae-group.gitlab.io/ae_lockname/coverage/index.html)
