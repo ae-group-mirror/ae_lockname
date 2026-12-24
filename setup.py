@@ -1,5 +1,5 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.4.109
-""" setup of ae namespace /home/andi/src/ae_lockname portion lockname: . """
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.4.110
+""" setup of ae namespace module portion lockname: named threading locks API. """
 import pathlib
 import sys
 from typing import Any
@@ -21,7 +21,7 @@ setup_kwargs: dict[str, Any] = {
         'Topic :: Software Development :: Libraries :: Python Modules',
         'Typing :: Typed',
     ],
-    'description': 'ae namespace /home/andi/src/ae_lockname portion lockname: ',
+    'description': 'ae namespace module portion lockname: named threading locks API',
     'extras_require': {
         'dev': [
             'ae_ae',
@@ -75,7 +75,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_lockname',
-    'version': '0.4.12',
+    'version': '0.4.13',
     'zip_safe': True,
 }
 

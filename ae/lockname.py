@@ -12,17 +12,17 @@ from ae.core import main_app_instance, print_out        # type: ignore
 from ae.console import APP_LOGGER                       # type: ignore
 
 
-__version__ = '0.4.12'
+__version__ = '0.4.13'
 
 
-type LockClassType = threading.Lock | threading.RLock   #: NamedLocks._lock_class type
+type LockType = 'threading.Lock | threading.RLock'      #: NamedLocks._lock_class type
 
 
 class NamedLocks:
     """ manage all named locks of your application. """
     locks_change_lock: ClassVar[threading.Lock] = threading.Lock()
     """ threading lock class variable used to change status of all NamedLock instances """
-    active_locks: ClassVar[dict[str, LockClassType]] = {}
+    active_locks: ClassVar[dict[str, LockType]] = {}
     """ class variable keeping a dictionary of all active RLock/Lock instances """
     active_lock_counters: ClassVar[dict[str, int]] = {}         #: lock counters class variable for reentrant locks
 
@@ -33,7 +33,7 @@ class NamedLocks:
         :param reentrant_locks:     pass `False` to use non-reentrant locks (`True`=reentrant locks).
         """
         self._lock_names = lock_names       #: tuple of lock names
-        self._lock_class: type[LockClassType] = threading.RLock if reentrant_locks else threading.Lock  #: not/reentrant
+        self._lock_class: type[LockType] = threading.RLock if reentrant_locks else threading.Lock  #: not/reentrant
         self._print_func = cae.dpo if (cae := main_app_instance()) and getattr(cae, 'startup_end', False) else print_out
         """ print function used to show debug and error messages """
 
